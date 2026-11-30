@@ -33,7 +33,11 @@ export default async function LocaleLayout({
   const locale = await getLocale();
 
   return (
-   <html lang={locale} className={outfit.variable} data-scroll-behavior="smooth">
+    <html
+      lang={locale}
+      className={outfit.variable}
+      data-scroll-behavior="smooth"
+    >
       <body className="antialiased">
         <NextIntlClientProvider>
           <MotionProvider>
