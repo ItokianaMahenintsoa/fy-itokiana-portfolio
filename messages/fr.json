@@ -13,7 +13,8 @@
     "about": "À propos",
     "contact": "Contact",
     "clockLabel": "Tana",
-    "clockAccessibleLabel": "Heure locale à Antananarivo :"
+    "clockAccessibleLabel": "Heure locale à Antananarivo :",
+    "languageLabel": "Choisir la langue"
   },
   "Preview": {
     "label": "Aperçu · Design tokens"
