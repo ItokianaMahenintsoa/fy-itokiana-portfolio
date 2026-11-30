@@ -16,6 +16,11 @@
     "clockAccessibleLabel": "Heure locale à Antananarivo :",
     "languageLabel": "Choisir la langue"
   },
+  "Footer": {
+    "copyright": "© {year} Fy · Antananarivo",
+    "socialLabel": "Réseaux sociaux",
+    "backToTop": "Retour en haut"
+  },
   "Preview": {
     "label": "Aperçu · Design tokens"
   }
