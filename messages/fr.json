@@ -11,7 +11,9 @@
     "navLabel": "Navigation principale",
     "projects": "Projets",
     "about": "À propos",
-    "contact": "Contact"
+    "contact": "Contact",
+    "clockLabel": "Tana",
+    "clockAccessibleLabel": "Heure locale à Antananarivo :"
   },
   "Preview": {
     "label": "Aperçu · Design tokens"

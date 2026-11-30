@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 
 import { AnimatedLink } from "@/components/ui/AnimatedLink";
+import { LocalClock } from "@/components/ui/LocalClock";
 
 const navItems = [
   { href: "#projets", key: "projects" },
@@ -31,6 +32,13 @@ export function Header() {
             ))}
           </ul>
         </nav>
+
+        <div className="col-start-3 justify-self-end">
+          <LocalClock
+            label={t("clockLabel")}
+            accessibleLabel={t("clockAccessibleLabel")}
+          />
+        </div>
       </div>
     </header>
   );
