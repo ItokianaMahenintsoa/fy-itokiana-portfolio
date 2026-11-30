@@ -1,19 +1,20 @@
+type SocialLink = {
+  name: string;
+  url: string;
+};
+
 type Site = {
   url: string;
   email: string;
-  social: {
-    github: string;
-    linkedin: string;
-    malt: string;
-  };
+  social: readonly SocialLink[];
 };
 
 export const site = {
   url: "[À COMPLÉTER]",
   email: "mahenintsoafyitokiana@gmail.com",
-  social: {
-    github: "[À COMPLÉTER]",
-    linkedin: "[À COMPLÉTER]",
-    malt: "[À COMPLÉTER]",
-  },
+  social: [
+    { name: "GitHub", url: "[À COMPLÉTER]" },
+    { name: "LinkedIn", url: "[À COMPLÉTER]" },
+    { name: "Malt", url: "[À COMPLÉTER]" },
+  ],
 } as const satisfies Site;
