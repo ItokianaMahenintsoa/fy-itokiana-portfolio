@@ -6,6 +6,13 @@
   "Layout": {
     "skipToContent": "Aller au contenu"
   },
+  "Header": {
+    "logoLabel": "Fy, retour en haut de la page",
+    "navLabel": "Navigation principale",
+    "projects": "Projets",
+    "about": "À propos",
+    "contact": "Contact"
+  },
   "Preview": {
     "label": "Aperçu · Design tokens"
   }
