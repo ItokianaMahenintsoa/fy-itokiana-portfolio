@@ -1,5 +1,7 @@
 import { getTranslations } from "next-intl/server";
 
+import { AnimatedLink } from "@/components/ui/AnimatedLink";
+
 const swatches = [
   { name: "bg", hex: "#0e0e10", className: "bg-bg" },
   { name: "surface", hex: "#161619", className: "bg-surface" },
@@ -74,6 +76,14 @@ export default async function Page() {
         <span className="relative block h-12 w-px overflow-hidden bg-line-2">
           <span className="absolute inset-0 animate-scroll-line bg-text" />
         </span>
+      </section>
+
+      <section className="flex flex-wrap items-center gap-8 border-t pt-12">
+        <AnimatedLink href="#content">Ancre interne</AnimatedLink>
+        <AnimatedLink href="https://github.com">GitHub</AnimatedLink>
+        <AnimatedLink href="#content" className="text-faint">
+          Lien interne atténué
+        </AnimatedLink>
       </section>
 
       <section className="overflow-hidden border-t pt-12">
