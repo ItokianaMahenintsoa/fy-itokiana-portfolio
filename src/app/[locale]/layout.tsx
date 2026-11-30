@@ -5,6 +5,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 import { MotionProvider } from "@/components/providers/MotionProvider";
 import { SkipLink } from "@/components/layout/SkipLink";
+import { Header } from "@/components/layout/Header";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -32,11 +33,16 @@ export default async function LocaleLayout({
   const locale = await getLocale();
 
   return (
-    <html lang={locale} className={outfit.variable}>
+    <html
+      lang={locale}
+      className={outfit.variable}
+      data-scroll-behavior="smooth"
+    >
       <body className="antialiased">
         <NextIntlClientProvider>
           <MotionProvider>
             <SkipLink />
+            <Header />
             <main id="content">{children}</main>
           </MotionProvider>
         </NextIntlClientProvider>

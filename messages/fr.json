@@ -6,6 +6,16 @@
   "Layout": {
     "skipToContent": "Aller au contenu"
   },
+  "Header": {
+    "logoLabel": "Fy, retour en haut de la page",
+    "navLabel": "Navigation principale",
+    "projects": "Projets",
+    "about": "À propos",
+    "contact": "Contact",
+    "clockLabel": "Tana",
+    "clockAccessibleLabel": "Heure locale à Antananarivo :",
+    "languageLabel": "Choisir la langue"
+  },
   "Preview": {
     "label": "Aperçu · Design tokens"
   }

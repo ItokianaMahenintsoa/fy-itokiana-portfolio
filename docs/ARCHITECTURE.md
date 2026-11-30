@@ -43,7 +43,8 @@ Conventions : un composant par fichier, export nommé, nom en PascalCase. Aucun 
 ## 4. Server et Client Components
 
 - **Server Components par défaut.** Ils n'envoient aucun JavaScript au navigateur.
-- `"use client"` uniquement pour ce qui est animé ou interactif : `Header` (sticky), `LocalClock`, `WordTicker`, `Reveal`.
+- `"use client"` uniquement pour ce qui est animé ou interactif : `HeaderBackdrop` (fond flouté du header sticky, piloté par un `IntersectionObserver`), `LocalClock`, `LanguageSwitch`, `WordTicker`, `Reveal`.
+- `Header` reste un Server Component : il rend le contenu (logo, navigation) et n'embarque que ces petites îles client (`HeaderBackdrop`, `LocalClock`, `LanguageSwitch`).
 - On place `"use client"` le plus bas possible dans l'arbre. `Reveal` est un client component qui enveloppe du contenu rendu côté serveur, sans le transformer en client component.
 - `LocalClock` s'affiche après le montage, pour éviter les erreurs d'hydratation.
 
