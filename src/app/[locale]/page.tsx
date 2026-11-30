@@ -1,6 +1,8 @@
 import { getTranslations } from "next-intl/server";
 
 import { AnimatedLink } from "@/components/ui/AnimatedLink";
+import { AvailabilityBadge } from "@/components/ui/AvailabilityBadge";
+import { Button } from "@/components/ui/Button";
 
 const swatches = [
   { name: "bg", hex: "#0e0e10", className: "bg-bg" },
@@ -63,16 +65,8 @@ export default async function Page() {
       </section>
 
       <section className="flex flex-wrap items-center gap-6 border-t pt-12">
-        <span className="inline-flex items-center gap-2.5 rounded-pill border border-line-2 px-4 py-2 text-label text-muted">
-          <span className="pulse-dot size-2 rounded-pill bg-accent" />
-          Disponible pour missions
-        </span>
-        <a
-          href="#"
-          className="inline-flex h-13 items-center rounded-pill bg-text px-7 font-medium text-bg transition-transform duration-300 ease-smooth hover:-translate-y-0.5"
-        >
-          Discutons de votre projet
-        </a>
+        <AvailabilityBadge>Disponible pour missions</AvailabilityBadge>
+        <Button href="#content">Discutons de votre projet</Button>
         <span className="relative block h-12 w-px overflow-hidden bg-line-2">
           <span className="absolute inset-0 animate-scroll-line bg-text" />
         </span>
